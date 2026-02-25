@@ -1,0 +1,15 @@
+app = "openlist-free-app"
+
+[build]
+
+[env]
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 80
+
+  [[services.ports]]
+    port = 443
